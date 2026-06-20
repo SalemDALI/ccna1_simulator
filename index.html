@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CCNA 1 - Quiz interactif</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script defer src="./data/questions.js"></script>
+    <script defer src="./app2.js"></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark">CCNA</div>
+          <div>
+            <div class="eyebrow">Quiz interactif</div>
+            <h1>Examen final ITNv7</h1>
+            <p>Questions à choix multiples, associations et schémas.</p>
+          </div>
+        </div>
+
+        <section class="panel">
+          <label class="search-label" for="search">Rechercher</label>
+          <input id="search" type="search" placeholder="Mot-clé, thème, numéro..." />
+          <div class="filters" id="filters"></div>
+        </section>
+
+        <section class="panel stats">
+          <div class="stat">
+            <span>Questions</span>
+            <strong id="stat-total">0</strong>
+          </div>
+          <div class="stat">
+            <span>Filtrées</span>
+            <strong id="stat-visible">0</strong>
+          </div>
+          <div class="stat">
+            <span>Page actuelle</span>
+            <strong id="stat-page">1</strong>
+          </div>
+        </section>
+
+        <section class="panel hint">
+          <h2>Mode étude</h2>
+          <p>
+            Clique sur un choix, passe à la question suivante et déplie la correction détaillée
+            après ta réponse.
+          </p>
+        </section>
+      </aside>
+
+      <main class="content">
+        <header class="toolbar">
+          <div class="toolbar-left">
+            <button class="ghost" id="prev-btn" type="button">Précédente</button>
+            <button class="ghost" id="next-btn" type="button">Suivante</button>
+            <button class="accent" id="shuffle-btn" type="button">Aléatoire</button>
+          </div>
+          <div class="toolbar-right">
+            <span class="pill" id="question-meta">Question</span>
+            <span class="pill" id="type-meta">Type</span>
+          </div>
+        </header>
+
+        <section class="progress-wrap">
+          <div class="progress-bar">
+            <div id="progress-fill"></div>
+          </div>
+          <div class="progress-text" id="progress-text"></div>
+        </section>
+
+        <article class="card" id="question-card"></article>
+      </main>
+    </div>
+  </body>
+</html>
